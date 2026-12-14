@@ -12,10 +12,7 @@ import java.util.UUID;
 @Data
 @Entity
 @MappedSuperclass
-public abstract class Company {
-    @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
-    private UUID id;
+public abstract class Company extends Record{
     private String companyId; // COMP-001, COMP-002
     private String companyName;
     private String legalName;

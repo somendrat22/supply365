@@ -23,4 +23,5 @@ public class SupplierCompany extends Company{
     private double rating;
     private Integer leadTimeInDays;
     private double minimumOrderValue;
+
 }
